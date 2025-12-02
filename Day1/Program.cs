@@ -1,6 +1,4 @@
-﻿using System.Reflection.Emit;
-
-class Program
+﻿class Program
 {
     public static int Part1Solve(string filename)
     {
